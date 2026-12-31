@@ -1,0 +1,45 @@
+# Output Verification Checklist (`Ludo_Lal_Assets_Generated.zip`)
+
+Before delivering `Ludo_Lal_Assets_Generated.zip`, verify every file:
+
+## Core Required Assets (30)
+- [ ] `generated_assets/01_bg_palace_clouds_tall.png` (9:16, full-bleed scene)
+- [ ] `generated_assets/02_bg_splash_tall.png` (9:16, full-bleed scene)
+- [ ] `generated_assets/03_bg_win_celebration_tall.png` (9:16, full-bleed scene)
+- [ ] `generated_assets/04_logo_ludo_lal.png` (1:1, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/05_prince_waving.png` (1:1, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/06_prince_thumbsup.png` (1:1, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/07_win_trophy_prince.png` (1:1, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/08_header_profile.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/09_header_passnplay.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/10_header_settings.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/11_header_royal_store.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/12_header_themes.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/13_header_spin_win.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/14_header_you_win.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/15_header_blank_ribbon.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/16_sheet_glossy_buttons.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/17_sheet_round_buttons_badges.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/18_panel_blush_marble_tall.png` (9:16, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/19_panel_dialog_and_row.png` (4:3, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/20_sheet_toggles_and_bars.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/21_sheet_mode_cards.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/22_sheet_pnp_rows_and_pills.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/23_sheet_coins_gems_pawns.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/24_sheet_settings_social_icons.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/25_sheet_avatars_4x3.png` (4:3, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/26_sheet_pnp_turban_portraits.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/27_sheet_6_theme_boards.png` (16:9, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/28_wheel_outer_marquee_rim.png` (1:1, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/29_wheel_inner_8_slices.png` (1:1, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/30_wheel_hub_and_pointer.png` (16:9, solid flat pure white #FFFFFF)
+
+## Optional Gameplay Assets (3)
+- [ ] `generated_assets/31_gameplay_board_royal_pastel.png` (1:1, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/32_gameplay_dice_cushion.png` (4:3, solid flat pure white #FFFFFF)
+- [ ] `generated_assets/33_sheet_dice_faces_1to6.png` (16:9, solid flat pure white #FFFFFF)
+
+- [ ] `MANIFEST.md` included with exact dimensions & status for every file
+- [ ] No blurry/low-res fakes or placeholder vector drawings
+- [ ] Wide `#FFFFFF` spacing on every sprite sheet (no overlapping items)
+- [ ] Packaged cleanly inside **`Ludo_Lal_Assets_Generated.zip`**
